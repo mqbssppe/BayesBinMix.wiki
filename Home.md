@@ -20,4 +20,4 @@ input:
 
 # Required R packages
 
-`label.switching`
+[`label.switching`](https://cran.r-project.org/web/packages/label.switching/index.html)
