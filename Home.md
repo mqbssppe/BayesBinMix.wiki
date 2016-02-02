@@ -14,7 +14,7 @@ input:
 * `burn`: burn-in period
 * `thinning`: save every `thinning`-th MCMC iteration
 * `ClusterPrior`: prior distribution of the number of components, either `'uniform'` or `'poisson'`
-* `ejectionAlpha`: parameter which controls the Beta proposal of the ejection/absorption move (between 0 and 1)
+* `ejectionAlpha`: parameter which controls the Beta proposal of the ejection/absorption move (between 0 and 1, suggestion: 0.2)
 * `outputDir`: output directory
 
 
