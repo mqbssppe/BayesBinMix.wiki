@@ -1,6 +1,6 @@
 Welcome to the BayesBinMix wiki!
 
-basic usage:
+# Basic usage:
 
 
     allocationSamplerBinMix( Kmax , alpha , beta , gamma , m , burn, data , thinning , ClusterPrior , ejectionAlpha , outputDir )
@@ -16,3 +16,8 @@ input:
 * `ClusterPrior`: prior distribution of the number of components, either `'uniform'` or `'poisson'`
 * `ejectionAlpha`: parameter which controls the Beta proposal of the ejection/absorption move (between 0 and 1)
 * `outputDir`: output directory
+
+
+# Required R packages
+
+`label.switching`
