@@ -38,6 +38,7 @@ Then, post-process the MCMC sample corresponding to the cold chain (posterior di
 
 Note that `outPrefix` should correspond to the same directory used in the `coupledMetropolis` function. The reordered output will be written to the same directory. The argument `nChains` corresponds to the number of parallel chains and it should be no larger than the number of available cores (at least two but a value between 4 and 8 is recommended). 
 
+For both functions more advanced options are available...
 
 # Required R packages
 
