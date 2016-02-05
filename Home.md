@@ -24,9 +24,19 @@ input:
 * `ejectionAlpha`: parameter which controls the Beta proposal of the ejection/absorption move (between 0 and 1, suggestion: 0.2)
 * `outputDir`: output directory
 
+Note: in this case the MCMC sample is post-processed automatically using the `label.switching` package.
+
 ## Parallel Metropolis coupled MCMC
 
-    coupledMetropolis(Kmax, nChains, binaryData, outPrefix, ClusterPrior, m = 1000)
+First run the MCMC sampler:
+
+    coupledMetropolis(Kmax, nChains, binaryData, outPrefix, ClusterPrior, m)
+
+Then, post-process the MCMC sample corresponding to the cold chain (posterior distribution) using the command:
+
+    dealWithLabelSwitching(outPrefix, binaryData)
+
+Note that `outPrefix` should correspond to the same directory used in the `coupledMetropolis` function. The reordered output will be written to the same directory.
 
 
 # Required R packages
