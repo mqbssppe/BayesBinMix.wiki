@@ -1,7 +1,14 @@
 Welcome to the BayesBinMix wiki!
 
+# Main functions
+
+* `allocationSamplerBinMix` applies the allocation sampler augmented with the Metropolis-Hastings proposals of Nobile and Fearnside (2007)
+* `coupledMetropolis` applies a parallel Metropolis coupled MCMC algorithm. In this case parallel chains are run and the first one corresponds to the actual posterior distribution, while the rest of them are heated versions.  
+
+
 # Basic usage:
 
+## Allocation MCMC Sampler
 
     allocationSamplerBinMix( Kmax , alpha , beta , gamma , m , burn, data , thinning , ClusterPrior , ejectionAlpha , outputDir )
 
@@ -17,7 +24,12 @@ input:
 * `ejectionAlpha`: parameter which controls the Beta proposal of the ejection/absorption move (between 0 and 1, suggestion: 0.2)
 * `outputDir`: output directory
 
+## Parallel Metropolis coupled MCMC
+
+    coupledMetropolis(Kmax, nChains, binaryData, outPrefix, ClusterPrior, m = 1000)
+
 
 # Required R packages
 
 [`label.switching`](https://cran.r-project.org/web/packages/label.switching/index.html)
+
