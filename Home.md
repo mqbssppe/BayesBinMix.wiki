@@ -26,9 +26,10 @@ input:
 
 ## Parallel Metropolis coupled MCMC
 
-    coupledMetropolis(Kmax, nChains, binaryData, outPrefix, ClusterPrior, m)
+    coupledMetropolis(Kmax, nChains, binaryData, outPrefix, ClusterPrior, m, heats)
 
-The argument `nChains` corresponds to the number of parallel chains and it should be no larger than the number of available cores (at least two but a value between 4 and 8 is recommended). 
+* `nChains`: corresponds to the number of parallel chains and it should be no larger than the number of available cores (at least two but a value between 4 and 8 is recommended). 
+* `heats`: should be a vector with `nChains` entries with `heats[1] = 1` and `heats[j]` for `j=2,...,nChains` between 0 and 1, e.g.: `nChains = seq(1,0.3,length = nChains)`. Some tuning may be necessary for achieving reasonable acceptance rates.
 
 Note: in both cases the MCMC sample is post-processed automatically using the `label.switching` package.
 
