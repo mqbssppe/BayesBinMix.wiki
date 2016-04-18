@@ -18,11 +18,11 @@ This algorithm is used to estimate mixture of multivariate Bernoulli distributio
 ## More advanced options
 
 
-* `alpha`: first shape parameter of the Beta prior distribution (positive)
-* `beta`: second shape parameter of the Beta prior distribution (positive)
-* `gamma`: a `Kmax`-dimensional vector containing the parameters of the Dirichlet prior distribution, e.g: `gamma = rep(1, Kmax)`
-* `ClusterPrior`: prior distribution of the number of components, either `'uniform'` or `'poisson'`
-* `ejectionAlpha`: parameter which controls the Beta proposal of the ejection/absorption move (between 0 and 1, suggestion: 0.2)
+* `alpha`: first shape parameter of the Beta prior distribution (positive). Default value: `alpha = 1`.
+* `beta`: second shape parameter of the Beta prior distribution (positive). Default value: `beta = 1`.
+* `gamma`: a `Kmax`-dimensional vector containing the parameters of the Dirichlet prior distribution. Default value: `gamma = rep(1, Kmax)`.
+* `ClusterPrior`: prior distribution of the number of components, either `'uniform'` or `'poisson'`. Default: poisson.
+* `ejectionAlpha`: parameter which controls the Beta proposal of the ejection/absorption move (between 0 and 1). Default value: 0.2.
 
 
 Note: in the MCMC sample is post-processed automatically using the `label.switching` package.
