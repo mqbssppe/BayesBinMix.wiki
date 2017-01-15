@@ -1,6 +1,8 @@
 Welcome to the BayesBinMix wiki!
 
-This algorithm is used to estimate mixture of multivariate Bernoulli distributions. The main algorithm corresponds to the allocation sampler augmented with the Metropolis-Hastings proposals of Nobile and Fearnside (2007). In addition, parallel chains are run and the first one corresponds to the actual posterior distribution, while the rest of them are heated versions.  
+This algorithm is used to estimate mixture of multivariate Bernoulli distributions. The main algorithm corresponds to the allocation sampler augmented with the Metropolis-Hastings proposals of Nobile and Fearnside (2007). In addition, parallel chains are run and the first one corresponds to the actual posterior distribution, while the rest of them are heated versions. See preprint for a detailed presentation:
+
+Papastamoulis, P. and Rattray, M. (2016). BayesBinMix: an R Package for Model Based Clustering of Multivariate Binary Data. [arXiv:1609.06960, (stat.CO)](https://arxiv.org/abs/1609.06960)
 
 
 # Basic usage:
@@ -33,6 +35,6 @@ For both functions more advanced options are available...
 
 1. [`label.switching`](https://cran.r-project.org/package=label.switching)
 2. [`foreach`](https://cran.r-project.org/package=foreach)
-3. [`doMC`](https://cran.r-project.org/package=doMC)
+3. [`doParallel`](https://cran.r-project.org/package=doParallel)
 4. [`coda`](https://CRAN.R-project.org/package=coda)
 
