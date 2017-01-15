@@ -6,7 +6,7 @@ This algorithm is used to estimate mixture of multivariate Bernoulli distributio
 # Basic usage:
 
 
-    coupledMetropolis(Kmax, nChains, binaryData, outPrefix, ClusterPrior, m, heats)
+    cm <- coupledMetropolis(Kmax, nChains, binaryData, outPrefix, ClusterPrior, m, heats)
 
 * `nChains`: corresponds to the number of parallel chains and it should be no larger than the number of available cores (at least two but a value between 4 and 8 is recommended). 
 * `heats`: should be a vector with `nChains` entries with `heats[1] = 1` and `0 < heats[j] < 1` for `j=2,...,nChains`, e.g.: `heats = seq(1,0.3,length = nChains)`. Some tuning may be necessary for achieving reasonable acceptance rates.
@@ -31,7 +31,8 @@ For both functions more advanced options are available...
 
 # Required R packages
 
-1. [`label.switching`](https://cran.r-project.org/web/packages/label.switching/index.html)
-2. [`foreach`](https://cran.r-project.org/web/packages/foreach/index.html)
-3. [`doMC`](https://cran.r-project.org/web/packages/doMC/index.html)
+1. [`label.switching`](https://cran.r-project.org/package=label.switching)
+2. [`foreach`](https://cran.r-project.org/package=foreach)
+3. [`doMC`](https://cran.r-project.org/package=doMC)
+4. [`coda`](https://CRAN.R-project.org/package=coda)
 
